@@ -1,7 +1,6 @@
 [build-system]
 requires = [
     "setuptools >= 77",
-    "setuptools_scm[toml] >= 6.4"
 ]
 build-backend = "setuptools.build_meta"
 
@@ -14,7 +13,7 @@ maintainers = [
     {name = "Jason R. Coombs", email = "jaraco@jaraco.com"},
     {name = "André Théo LAURET", email = "andre.lauret@eclipse-technology.eu"},
 ]
-license = "MIT"
+license = {text = "MIT"}
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -31,7 +30,7 @@ requires-python = ">= 3.10"
 dependencies = [
     "typing_extensions >= 4.14.0",
 ]
-dynamic = ["version"]
+version = "4.8.0"
 
 [project.urls]
 Documentation = "https://typeguard.readthedocs.io/en/latest/"
@@ -58,7 +57,3 @@ doc = [
 
 [tool.setuptools.package-data]
 typeguard = ["py.typed"]
-
-[tool.setuptools_scm]
-version_scheme = "post-release"
-local_scheme = "dirty-tag"
